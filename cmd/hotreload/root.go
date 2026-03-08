@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/ajdevs/goHotReloader/internal/hotreload"
+	"github.com/ajdeevs/goHotReloader/internal/hotreload"
 	"github.com/spf13/cobra"
 )
 

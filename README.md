@@ -7,7 +7,7 @@
 Install directly with `go install` (replace the module path with your fork if needed):
 
 ```bash
-go install github.com/ajdevs/goHotReloader/cmd/hotreload@latest
+go install github.com/ajdeevs/goHotReloader/cmd/hotreload@latest
 ```
 
 Or, from the project root for local development:
